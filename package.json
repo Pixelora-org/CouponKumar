@@ -1,0 +1,26 @@
+{
+  "name": "getyourcashback",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Compare prices after cashback. Website and Chrome extension share one TypeScript core.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace=@gyc/web",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:push": "node --env-file=apps/web/.env.local scripts/apply-migrations.mjs",
+    "db:seed": "node --env-file=apps/web/.env.local scripts/apply-sql.mjs db/seed.sql",
+    "ingest": "node --env-file=apps/web/.env.local --conditions=react-server --import tsx scripts/ingest.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

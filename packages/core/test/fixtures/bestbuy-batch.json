@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "sku": 1111111,
+      "name": "Example Headphones",
+      "upc": "000123456789",
+      "modelNumber": "WH1000XM5/B",
+      "manufacturer": "Sony",
+      "salePrice": 328.0,
+      "regularPrice": 399.99,
+      "url": "https://api.bestbuy.com/click/-/1111111",
+      "image": "https://example.com/headphones.jpg",
+      "onlineAvailability": true
+    },
+    {
+      "sku": 2222222,
+      "name": "Example Mouse",
+      "upc": "000987654321",
+      "modelNumber": "910-006556",
+      "manufacturer": "Logitech",
+      "salePrice": null,
+      "regularPrice": 99.95,
+      "url": "https://api.bestbuy.com/click/-/2222222",
+      "image": "https://example.com/mouse.jpg",
+      "onlineAvailability": false
+    }
+  ]
+}

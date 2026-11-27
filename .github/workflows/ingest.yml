@@ -1,0 +1,18 @@
+# Disabled until the site is deployed. Delete the job's `if: false` line to turn on the daily run.
+name: ingest
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+jobs:
+  ingest:
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh Best Buy and eBay offers
+        env:
+          INGEST_URL: ${{ secrets.INGEST_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: curl --fail-with-body --silent --show-error --request POST --header "Authorization: Bearer ${CRON_SECRET}" "$INGEST_URL"

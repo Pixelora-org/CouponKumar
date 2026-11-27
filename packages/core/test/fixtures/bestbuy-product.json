@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "sku": 1111111,
+      "name": "Example WH-1000XM5 Headphones Black",
+      "upc": "000123456789",
+      "modelNumber": "WH1000XM5/B",
+      "manufacturer": "Sony",
+      "salePrice": 328.0,
+      "regularPrice": 399.99,
+      "url": "https://api.bestbuy.com/click/-/1111111",
+      "image": "https://example.com/headphones.jpg",
+      "onlineAvailability": true
+    }
+  ]
+}

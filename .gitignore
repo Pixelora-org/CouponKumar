@@ -1,0 +1,14 @@
+node_modules/
+.env*
+!.env.example
+!**/.env.example
+.DS_Store
+.neon
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+.vercel
+.neon
